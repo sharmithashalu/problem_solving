@@ -28,10 +28,19 @@ for ch in name:
     print("Uppercase =", upper)
     print("Lowercase =", lower)'''
 
-text = input("Enter a word: ")
+'''text = input("Enter a word: ")
 reverse = ""
 
 for i in text:
     reverse = i + reverse
 
-print(reverse)
+print(reverse)'''
+class Solution:
+    def firstPalindrome(self, s: str) -> int:
+        n = len(s)
+
+        for i in range(n):
+            if s[i] == s[n - i - 1]:
+                return i
+
+        return -1
