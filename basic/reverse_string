@@ -14,14 +14,24 @@ print(len(x))'''
 for i in range(len(x)):
     print(i, x[i],end="")'''
 
-name = input("Enter a string: ")
+'''name = input("Enter a string: ")
 
 upper = 0
 lower = 0
 
 for ch in name:
-    # uppercase check pannu
-    # lowercase check pannu
+    if ch.isupper():
+        upper += 1
+    elif ch.islower():
+        lower += 1
 
     print("Uppercase =", upper)
-    print("Lowercase =", lower)
+    print("Lowercase =", lower)'''
+
+text = input("Enter a word: ")
+reverse = ""
+
+for i in text:
+    reverse = i + reverse
+
+print(reverse)

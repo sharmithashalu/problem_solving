@@ -42,10 +42,16 @@ for i in sentence:
 
 print(f"Vowel count: {count}") '''
 
-name = input("enter a namae :")
+'''name = input("enter a namae :")
 count = 0
 for i in name:
     if i in "aeiouAEIOU" :
         count = count + 1
-print(f"vowels : {count}")
+print(f"vowels : {count}")'''
+name = input("enter a name :")
+count = 0
+for i in name:
+    if i in "aeiouAEIOU" :
+        count = count + 1
+    print(f"vowels : {count}")
         

@@ -30,6 +30,13 @@ print("vowels :",count)'''
 '''x = int(input("enter a number :"))
 for i in range(x):
     print(i, end = " ")'''
-x = int(input("enter a number :"))
+'''x = int(input("enter a number :"))
 for i in range(1,20):
-    print(x)
+    print(x)'''
+
+text = input("enter a name :")
+reverse = text[::-1]
+if text == reverse:
+    print("palindrom")
+else:
+    print("not palindrom")

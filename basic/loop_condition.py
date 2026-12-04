@@ -6,7 +6,14 @@ for i in numbers:
 for i in numbers:
     print(i)'''
 
-numbers = [10, 39, 56, 78, 90]
+'''numbers = [10, 39, 56, 78, 90]'''
 
-for i in numbers:
-    print(i * 2)
+'''for i in range(1, 6):
+    print(i)'''
+for i in range(1, 11):
+    if i % 2 == 0:
+        print(i)
+for i in range(1,55):
+    if i % 2 == 0:
+        print(i)
+        
